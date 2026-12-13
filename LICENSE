@@ -1,0 +1,103 @@
+MailPossible End User License Agreement
+
+Copyright (c) 2026 DevPossible LLC All rights reserved.
+
+This agreement is between you and DevPossible LLC ("DevPossible"). It covers
+the MailPossible application, its installers and its updates (the "Software").
+By installing or using the Software you accept it. If you do not accept it, do
+not install or use the Software.
+
+1. License
+
+DevPossible grants you a personal, non-exclusive, non-transferable license to
+install and use the Software, subject to this agreement. The Software is
+licensed, not sold. DevPossible keeps all rights it does not grant here.
+
+2. Free edition
+
+You may use the Software without a license key, for personal or commercial
+purposes, with the limits the Software enforces, including a limit of one
+enabled mail account.
+
+3. License keys
+
+A purchased license key removes the free edition's limits. The key sold today is
+a personal license: it is for one individual, who may use it for personal or
+work tasks, on up to five computers at the same time. It is not a license for an
+organization, and may not be shared among its people. You may deactivate a
+computer to move an activation. A personal license does not expire. You may not
+sell, share or publish your key.
+
+The Software contacts the license service run by Polar (polar.sh) to activate,
+check and deactivate a key. It sends the key, an activation identifier and the
+computer's name. A license that cannot be checked for an extended period stops
+unlocking the Software until it can be checked again.
+
+DevPossible may disable a key that was refunded, charged back, obtained
+fraudulently or used in breach of this agreement. Payment, taxes and refunds are
+handled as stated at the time of purchase.
+
+4. Restrictions
+
+Except where the law or a third-party license permits it despite this agreement,
+you may not:
+
+  a. copy or distribute the Software, other than the unmodified installer as
+     downloaded from DevPossible for your own use or your organization's;
+  b. modify, reverse engineer, decompile or disassemble the Software;
+  c. remove or work around its license checks or limits;
+  d. rent, lease, resell or offer the Software as a service; or
+  e. remove its copyright or license notices.
+
+5. Third-party software
+
+The Software includes third-party components. Each remains under its own
+license. Where such a license gives you rights that this agreement would
+otherwise restrict, the third-party license prevails for that component. The
+notices are included with the Software: see About, or run
+"mailpossible --export-licenses <new-folder>".
+
+6. Mail you process
+
+The Software signs in to the mail accounts you connect and reads, labels, moves
+and deletes messages in them, by rules you set and by the decisions of a
+language model you choose. Connect only accounts you own or are authorized to
+manage. You are responsible for that authorization and for what the Software
+does to messages on your instructions; review its decisions before letting it
+act on its own. Your messages, settings and credentials stay on the computer
+that runs the Software, except for what it sends to the language model service,
+mail provider and Nylas account you configure, the notifications you configure
+it to send, and what an AI agent you give access to reads. Those services,
+models and agents, and any language model runtime the Software downloads at your
+request, are not part of the Software and remain under their own terms.
+
+7. No warranty
+
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, TITLE AND NON-INFRINGEMENT. DEVPOSSIBLE DOES NOT WARRANT THAT THE
+SOFTWARE IS ERROR-FREE, THAT A LANGUAGE MODEL'S DECISIONS ARE CORRECT, OR THAT NO
+MESSAGE WILL BE MISFILED OR DELETED.
+
+8. Limitation of liability
+
+TO THE EXTENT THE LAW ALLOWS, DEVPOSSIBLE IS NOT LIABLE FOR ANY INDIRECT,
+INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOSS OF DATA,
+PROFITS OR BUSINESS, ARISING FROM THE SOFTWARE. DEVPOSSIBLE'S TOTAL LIABILITY
+IS LIMITED TO THE GREATER OF WHAT YOU PAID FOR THE SOFTWARE OR USD 25.
+
+Some places do not allow these exclusions, so parts of sections 7 and 8 may not
+apply to you, and nothing here limits rights you have by law that cannot be
+limited.
+
+9. Ending this agreement
+
+This agreement ends if you break it. When it ends you must stop using the
+Software and delete your copies. Sections 4, 5, 7, 8 and 9 continue to apply.
+
+10. General
+
+This agreement is the whole agreement about the Software. If part of it cannot
+be enforced, the rest stays in effect. DevPossible may change it for a later
+version of the Software; the agreement shipped with a version applies to that
+version.
