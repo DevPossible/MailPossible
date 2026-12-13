@@ -4,9 +4,6 @@ Email triage for Windows and Linux, as a desktop app or a web server in a contai
 model you choose reads new mail and decides what to do with it; rules you write decide first, and
 anything it is unsure about waits for you.
 
-> MailPossible is being rebuilt on a new foundation. The first release of the new version is not
-> out yet; this page describes what it will do.
-
 - Watches IMAP, Gmail and Outlook accounts, and any mailbox connected through Nylas.
 - Sorts each message: archive, move to a folder, mark as spam, delete or keep, with a category,
   an urgency and a short summary.
@@ -22,7 +19,7 @@ anything it is unsure about waits for you.
 
 ## Download
 
-Releases will be at [Releases](https://github.com/DevPossible/MailPossible/releases/latest):
+Download the [latest release](https://github.com/DevPossible/MailPossible/releases/latest).
 
 | System | File |
 | --- | --- |
@@ -33,6 +30,9 @@ Releases will be at [Releases](https://github.com/DevPossible/MailPossible/relea
 Check a download against `SHA256SUMS`. The desktop app tells you when a newer version is out.
 
 ## Container
+
+The [Docker Hub image](https://hub.docker.com/r/devpossible/mailpossible/tags) runs on Linux
+amd64. Replace `latest` below with a published version number to pin that release.
 
 ```sh
 docker run -d --name mailpossible --restart unless-stopped \
