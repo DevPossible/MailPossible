@@ -1,0 +1,74 @@
+# MailPossible
+
+Email triage for Windows and Linux, as a desktop app or a web server in a container. A language
+model you choose reads new mail and decides what to do with it; rules you write decide first, and
+anything it is unsure about waits for you.
+
+> MailPossible is being rebuilt on a new foundation. The first release of the new version is not
+> out yet; this page describes what it will do.
+
+- Watches IMAP, Gmail and Outlook accounts, and any mailbox connected through Nylas.
+- Sorts each message: archive, move to a folder, mark as spam, delete or keep, with a category,
+  an urgency and a short summary.
+- Uses a model on a server you name (Ollama, or anything with an OpenAI-compatible API), or one it
+  runs on this computer. Nothing is sent anywhere you did not choose.
+- Scores spam and phishing before the model sees a message.
+- Runs your rules before and after the model, to decide outright, adjust its decision, or add
+  actions such as starring, labelling, forwarding or notifying you.
+- Learns which senders you trust, block or always review.
+- Puts uncertain decisions in a review queue, and keeps a history of everything it did.
+- Notifies you by email, webhook, Pushbullet, PagerDuty, OpsGenie, Twilio SMS or MQTT.
+- Lets an AI agent work with your mail settings over MCP, if you allow it.
+
+## Download
+
+Releases will be at [Releases](https://github.com/DevPossible/MailPossible/releases/latest):
+
+| System | File |
+| --- | --- |
+| Windows 10 and 11, x64 | `MailPossible-Windows-x64.msi` |
+| Debian 13, Ubuntu 24.04 or newer | `MailPossible-Debian-amd64.deb` |
+| Fedora | `MailPossible-Fedora-x86_64.rpm` |
+
+Check a download against `SHA256SUMS`. The desktop app tells you when a newer version is out.
+
+## Container
+
+```sh
+docker run -d --name mailpossible --restart unless-stopped \
+  -p 127.0.0.1:8443:8443 -v mailpossible-data:/app/data \
+  --cap-drop ALL --security-opt no-new-privileges \
+  devpossible/mailpossible:latest
+docker logs mailpossible
+```
+
+Open <https://localhost:8443>, accept the certificate the server made for itself, and enter the setup
+code from the log. To update, pull the new image and replace the container; your data stays in the
+volume.
+
+The image holds no model runtime. Point MailPossible at a model server, or run llama.cpp's server
+beside it: see `compose.yaml`.
+
+## AI agents (MCP)
+
+Agent access is off until you set it up in Settings, and can be read-only. Saved passwords and
+tokens are never given to an agent.
+
+- Desktop: Settings shows the configuration to add to your agent.
+- Container: make a token in Settings and point the agent at `https://<server>:8443/mcp` with it as
+  a bearer token. The agent has to trust the server's certificate; to use your own, set
+  `MAILPOSSIBLE_TLS_CERT` and `MAILPOSSIBLE_TLS_KEY`.
+
+## Free and licensed
+
+The free edition processes one mail account. A license removes the limit.
+
+Connect only accounts you own or are authorized to manage.
+
+## Support
+
+The [user guide](https://github.com/DevPossible/MailPossible/wiki) covers every feature; the **?**
+button in the app's title bar opens it. For anything else, email support@devpossible.com. Never send
+or post your license key or passwords.
+
+MailPossible is proprietary software; see [LICENSE](LICENSE).
