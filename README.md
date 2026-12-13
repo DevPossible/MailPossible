@@ -31,23 +31,35 @@ Check a download against `SHA256SUMS`. The desktop app tells you when a newer ve
 
 ## Container
 
-The [Docker Hub image](https://hub.docker.com/r/devpossible/mailpossible/tags) runs on Linux
-amd64. Replace `latest` below with a published version number to pin that release.
+The [Docker Hub image](https://hub.docker.com/r/devpossible/mailpossible) runs on Linux amd64.
+Replace `latest` below with a published version from its
+[tags](https://hub.docker.com/r/devpossible/mailpossible/tags) to pin that release.
+
+**Docker Desktop:** search for `devpossible/mailpossible` and select **Run**. Docker Desktop does not
+fill in the port or the volume, so open **Optional settings** and set **Host port** `8443` and a
+volume with host path `mailpossible-data` and container path `/app/data`. The setup code is in the
+container's **Logs** tab.
+
+**Command line:**
 
 ```sh
 docker run -d --name mailpossible --restart unless-stopped \
   -p 127.0.0.1:8443:8443 -v mailpossible-data:/app/data \
+  --add-host host.docker.internal:host-gateway \
   --cap-drop ALL --security-opt no-new-privileges \
   devpossible/mailpossible:latest
 docker logs mailpossible
 ```
 
 Open <https://localhost:8443>, accept the certificate the server made for itself, and enter the setup
-code from the log. To update, pull the new image and replace the container; your data stays in the
-volume.
+code from the log. To update, pull the new image and replace the container with the same volume;
+your accounts, history, settings and models stay in it. The
+[user guide](https://github.com/DevPossible/MailPossible/wiki/Installing) has a compose file and
+every setting.
 
-The image holds no model runtime. Point MailPossible at a model server, or run llama.cpp's server
-beside it: see `compose.yaml`.
+AI models can run inside the container: under **Language Models**, **Install and use** downloads
+llama.cpp and the recommended models into the volume and runs them on the CPU. Ollama on the same
+computer is found at `http://host.docker.internal:11434` without settings.
 
 ## AI agents (MCP)
 
