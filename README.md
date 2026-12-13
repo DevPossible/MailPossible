@@ -61,7 +61,8 @@ tokens are never given to an agent.
 
 ## Free and licensed
 
-The free edition processes one mail account. A license removes the limit.
+The free edition processes one mail account. A license removes the limit: buy MailPossible once for
+every 1.x release, or subscribe to the AIPossible bundle, which always includes new versions.
 
 Connect only accounts you own or are authorized to manage.
 
