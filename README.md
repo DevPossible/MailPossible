@@ -4,7 +4,7 @@ Email triage for Windows and Linux, as a desktop app or a web server in a contai
 model you choose reads new mail and decides what to do with it; rules you write decide first, and
 anything it is unsure about waits for you.
 
-- Watches IMAP, Gmail and Outlook accounts, and any mailbox connected through Nylas.
+- Watches IMAP, Gmail and Outlook accounts, and Gmail and Outlook mailboxes connected through Maton (the recommended way) or Nylas.
 - Sorts each message: archive, move to a folder, mark as spam, delete or keep, with a category,
   an urgency and a short summary.
 - Uses a model on a server you name (Ollama, or anything with an OpenAI-compatible API), or one it
